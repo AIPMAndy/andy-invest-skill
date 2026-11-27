@@ -1,0 +1,45 @@
+# Andy Investment Skill
+
+> AI-powered investment decision system integrating portfolio management, risk control, and market intelligence
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/andy-invest-skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-29
+
+## 这是什么
+
+Andy 投资决策系统 - 整合投资记录、组合管理、复盘分析、风险评估与市场情报的完整投资操作系统
+Andy Investment Skill is not a stock recommendation bot. It's a systematic investment framework that helps you:
+
+## 内容目录
+
+- What This Is
+- Investment Series Projects
+- How Projects Work Together
+- Philosophy & Principles
+- Quick Start
+- Important Disclaimers
+- Andy's Three Core Product Lines
+- Disclaimer
+- License
+- Contributing
+- Contact
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：Andy Investment Skill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-29
+- 仓库：https://github.com/AIPMAndy/andy-invest-skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/andy-invest-skill/blob/main/llms.txt)
